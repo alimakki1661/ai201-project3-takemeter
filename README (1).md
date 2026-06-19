@@ -253,13 +253,7 @@ I provided the accuracy results and confusion matrix and asked Claude to identif
 
 ## Demo Video
 
-[TODO: Record a 3-5 minute video showing:
-1. 3-5 posts being classified by your fine-tuned model with label and confidence visible
-2. One correct prediction with narration of why it's reasonable
-3. One incorrect prediction with narration of what went wrong
-4. Brief walkthrough of your evaluation report
-
-Upload to YouTube or similar and link here.]
+Link: https://www.loom.com/share/5fce964e731b4b1fa5c70ef47fe676cb
 
 ---
 
@@ -311,3 +305,4 @@ ai201-project3-takemeter/
 3. **Tighten label definitions:** Define discussion by a structural feature (e.g., "poses a question or explores a hypothesis") rather than by exclusion
 4. **Larger model:** Try a larger base model (RoBERTa, ALBERT) or increase training examples to 300-500
 5. **Error analysis with domain experts:** Have r/Valorant community members label the hard boundary cases and see where human annotators disagree
+
